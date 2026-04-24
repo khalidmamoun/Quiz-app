@@ -1,0 +1,121 @@
+[
+  
+        
+        {
+        "title": "What does HTML stand for?",
+        "answer_1": "HyperText Markup Language",
+        "answer_2": "Home Tool Markup Language",
+        "answer_3": "Hyperlinks and Text Markup Language",
+        "rightanswer": "HyperText Markup Language"
+    },
+    {
+        "title": "Which HTML tag is used to define a paragraph?",
+        "answer_1": "<para>",
+        "answer_2": "<p>",
+        "answer_3": "<paragraph>",
+        "rightanswer": "<p>"
+    },
+    {
+        "title": "How can you create a link in HTML?",
+        "answer_1": "<a href='url'>link text</a>",
+        "answer_2": "<link url='url'>link text</link>",
+        "answer_3": "<url>link text</url>",
+        "rightanswer": "<a href='url'>link text</a>"
+    },
+    {
+        "title": "Which tag is used to insert an image in HTML?",
+        "answer_1": "<img>",
+        "answer_2": "<image>",
+        "answer_3": "<picture>",
+        "rightanswer": "<img>"
+    },
+    {
+        "title": "What is the correct HTML element for inserting a line break?",
+        "answer_1": "<break>",
+        "answer_2": "<lb>",
+        "answer_3": "<br>",
+        "rightanswer": "<br>"
+    },
+    {
+        "title": "Which attribute is used to specify the URL of a link in HTML?",
+        "answer_1": "src",
+        "answer_2": "href",
+        "answer_3": "link",
+        "rightanswer": "href"
+    },
+    {
+        "title": "What is the correct HTML element for the largest heading?",
+        "answer_1": "<heading>",
+        "answer_2": "<h1>",
+        "answer_3": "<head>",
+        "rightanswer": "<h1>"
+    },
+    {
+        "title": "Which HTML tag is used to define an unordered list?",
+        "answer_1": "<ul>",
+        "answer_2": "<ol>",
+        "answer_3": "<list>",
+        "rightanswer": "<ul>"
+    },
+    {
+        "title": "How do you add a comment in HTML?",
+        "answer_1": "// This is a comment",
+        "answer_2": "<!-- This is a comment -->",
+        "answer_3": "# This is a comment",
+        "rightanswer": "<!-- This is a comment -->"
+    },
+    {
+        "title": "Which HTML element is used to define the title of a document?",
+        "answer_1": "<title>",
+        "answer_2": "<head>",
+        "answer_3": "<meta>",
+        "rightanswer": "<title>"
+    },
+    {
+        "title": "What is the correct HTML element for inserting a horizontal line?",
+        "answer_1": "<line>",
+        "answer_2": "<hr>",
+        "answer_3": "<hl>",
+        "rightanswer": "<hr>"
+    },
+
+    {
+        "title": "Which attribute is used to specify an alternative text for an image, if the image cannot be displayed?",
+        "answer_1": "alt",
+        "answer_2": "title",
+        "answer_3": "src",
+        "rightanswer": "alt"
+    },
+    {
+        "title": "Which HTML tag is used to define a table row?",
+        "answer_1": "<tr>",
+        "answer_2": "<td>",
+        "answer_3": "<row>",
+        "rightanswer": "<tr>"
+    },
+    {
+        "title": "What is the correct HTML element for playing audio files?",
+        "answer_1": "<audio>",
+        "answer_2": "<sound>",
+        "answer_3": "<music>",
+        "rightanswer": "<audio>"
+    },
+    {
+        "title": "Which HTML tag is used to define a division or a section in an HTML document?",
+        "answer_1": "<section>",
+        "answer_2": "<div>",
+        "answer_3": "<span>",
+        "rightanswer": "<div>"
+    } ,
+    {
+        "title": "What is the correct HTML element for inserting a video file?",
+        "answer_1": "<video>",
+        "answer_2": "<movie>",
+        "answer_3": "<media>",
+        "rightanswer": "<video>"
+    }
+
+
+
+
+]
